@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile.svg" width="100%" alt="Ulas Kavuncuoglu" />
+  <img src="./assets/profile.png" width="680" alt="Ulas Kavuncuoglu" />
 </div>
 
 ### hey, i'm Ulas
